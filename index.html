@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Pokédex Mobile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="pokedex">
+    <!-- Topo da Pokédex (Lente azul + luzes) -->
+    <header class="pokedex-header">
+      <div class="camera-lens" id="camera-lens">
+        <div class="lens-reflection"></div>
+      </div>
+      <div class="status-lights">
+        <span class="light red"></span>
+        <span class="light yellow"></span>
+        <span class="light green"></span>
+      </div>
+      <span class="brand-title">POKÉDEX</span>
+    </header>
+
+    <!-- Moldura da Tela -->
+    <section class="screen-bezel">
+      <div class="top-dots">
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Tela Digital -->
+      <div class="screen" id="screen">
+        <div class="screen-header">
+          <span id="poke-id">#025</span>
+          <span id="poke-name">PIKACHU</span>
+        </div>
+
+        <div class="sprite-stage">
+          <img id="poke-img" src="" alt="Pokémon" />
+        </div>
+
+        <div class="types-container" id="poke-types">
+          <!-- Tipos inseridos via JS -->
+        </div>
+
+        <p class="poke-desc" id="poke-desc">
+          Carregando dados da Pokédex...
+        </p>
+      </div>
+
+      <div class="bezel-footer">
+        <span class="mini-dot"></span>
+        <div class="speaker-vents">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Controles Inferiores -->
+    <footer class="controls">
+      <button class="btn-cry" id="btn-cry" title="Ouvir som do Pokémon" aria-label="Ouvir grito do Pokémon">
+        🔊 SOM
+      </button>
+
+      <button class="btn-random" id="btn-random">
+        🎲 SORTEAR POKÉMON
+      </button>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
